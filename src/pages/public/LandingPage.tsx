@@ -507,7 +507,7 @@ export const LandingPage: React.FC = () => {
                   </div>
                 </div>
                 <div className="flex items-center gap-2 text-xs font-medium text-slate-600">
-                  <span>সাপোর্ট: +880 1800-000000</span>
+                  <span>সাপোর্ট: +880 13177-42771</span>
                   <span aria-hidden="true">·</span>
                   <span className="text-[#07865F] font-semibold">Asia/Dhaka</span>
                 </div>
@@ -941,7 +941,7 @@ export const LandingPage: React.FC = () => {
             <p className="text-xs text-slate-400 mt-3 leading-relaxed">
               বাংলাদেশের অনলাইন সেলার ও রিটেইল ব্যবসায়ীদের জন্য পূর্ণাঙ্গ Multi-Tenant ব্যবসা পরিচালনা প্ল্যাটফর্ম।
             </p>
-            <p className="text-sm font-semibold text-white mt-4">WhatsApp সাপোর্ট: +880 1800-000000</p>
+            <p className="text-sm font-semibold text-white mt-4">WhatsApp সাপোর্ট: +880 13177-42771</p>
           </div>
           <div>
             <p className="text-sm font-bold text-emerald-400 mb-3">এক নজরে</p>
