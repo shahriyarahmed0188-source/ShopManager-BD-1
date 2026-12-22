@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: shopmanager-bd
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: APP_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: STEADFAST_API_KEY
+        sync: false
+      - key: STEADFAST_SECRET_KEY
+        sync: false
+      - key: PATHAO_CLIENT_ID
+        sync: false
+      - key: PATHAO_CLIENT_SECRET
+        sync: false
+      - key: REDX_API_TOKEN
+        sync: false
+      - key: BKASH_APP_KEY
+        sync: false
+      - key: SSLCOMMERZ_STORE_ID
+        sync: false
